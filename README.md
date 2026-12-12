@@ -12,6 +12,9 @@ Senior Tech Lead with ~10 years shipping enterprise software and leading teams o
 
 🌐 Portfolio: [vsshukla.github.io](https://vsshukla.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/vsshukla)
 
+### 🔭 Featured open-source project
+**[Agentic Health Analytics](https://github.com/vsshukla/agentic-health-analytics)**: plain-English healthcare questions answered by a **LangGraph** multi-agent team that writes governed SQL through an **MCP server**, pauses for **human approval** before touching patient-level data, and streams its reasoning live. FastAPI SSE · sqlglot guardrails · evals · 26 tests · Docker · CI.
+
 ### What I work on
 - **Agentic AI & multi-agent systems:** CrewAI, LangGraph, AutoGen, Google ADK, MCP
 - **NL-to-SQL & RAG:** built a CrewAI NL-to-SQL platform on Snowflake with 90% SQL accuracy, cutting user analysis time by 50%
