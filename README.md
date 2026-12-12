@@ -1,8 +1,16 @@
 ## Hi, I'm Vikas Shukla 👋
 
-**Full-Stack GenAI Architect** · Senior Tech Lead at CitiusTech · Pune, India (open to remote)
+### Senior Tech Lead & GenAI Architect · Agentic AI for Healthcare · Azure & AWS
 
-I build GenAI products end to end, from the React/Node.js app to the AI agents behind it. ~10 years in software engineering, leading teams of 5–13 engineers on healthcare and life sciences platforms.
+**I lead teams that take GenAI from demo to production.**
+
+Senior Tech Lead with ~10 years shipping enterprise software and leading teams of up to 13 engineers for US and European clients. Today I architect agentic AI systems for healthcare and life sciences, including Genentech.
+
+- 🚀 Architected a **CrewAI multi-agent NL-to-SQL platform** on Snowflake: **90% SQL accuracy, 50% faster analysis** for clinical teams
+- 🛡️ Built **GenAI guardrails** that catch hallucination, bias and toxicity before outputs reach users
+- 🧩 Own the **full stack**, from React/Node.js products to Python AI services, on Azure and AWS
+
+🌐 Portfolio: [vsshukla.github.io](https://vsshukla.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/vsshukla)
 
 ### What I work on
 - **Agentic AI & multi-agent systems:** CrewAI, LangGraph, AutoGen, Google ADK, MCP
